@@ -2,7 +2,7 @@
 
 Square GTK theme and GNOME Shell extension based on Adwaita.
 
-![Adwita Square](https://img.shields.io/badge/GNOME-45%20--%2052-blue)
+![Adwita Square](https://img.shields.io/badge/GNOME-45%20--%2051-blue)
 ![License](https://img.shields.io/badge/License-LGPL--2.1-green)
 
 **Adwita Square** transforms GNOME Shell and GTK applications into a clean, modern, square aesthetic while preserving native Adwaita look and feel.
@@ -23,14 +23,28 @@ Square GTK theme and GNOME Shell extension based on Adwaita.
 
 ## 💻 Compatibility
 
-- **GNOME Shell:** 45, 46, 47, 48, 49, 50, 51, 52
+- **GNOME Shell:** 45, 46, 47, 48, 49, 50, 51
 - **Toolkits:** GTK 4, GTK 3, Libadwaita
 
 ---
 
 ## 🚀 Installation
 
-### Option 1: Manual Installation from Source
+### Option 1: Install from GitHub Releases (Recommended)
+
+1. Download `adwita-square@g-mobile.eu.shell-extension.zip` from the [Releases](https://github.com/Mikolaj75/adwita-square/releases) page.
+
+2. Install the package:
+   ```bash
+   gnome-extensions install --force adwita-square@g-mobile.eu.shell-extension.zip
+   ```
+
+3. Restart GNOME Shell (or log out and log back in on Wayland), then enable the extension:
+   ```bash
+   gnome-extensions enable adwita-square@g-mobile.eu
+   ```
+
+### Option 2: Manual Installation from Source
 
 1. Clone or download this repository:
    ```bash
@@ -59,6 +73,19 @@ Open the extension settings via:
   ```bash
   gnome-extensions prefs adwita-square@g-mobile.eu
   ```
+
+---
+
+## ⚠️ Disclaimer
+
+> [!WARNING]
+> **Personal Use & Use at Your Own Risk**
+>
+> **Adwita Square** is created strictly for **personal use** and was developed with the assistance of **AI tools**.
+>
+> This extension modifies GNOME Shell runtime styles, GTK 3/4 user stylesheets (`~/.config/gtk-3.0/`, `~/.config/gtk-4.0/`), icon themes (`~/.icons/`), and optionally browser profile files (Firefox `userChrome.css` / Chromium `Preferences`).
+>
+> **Installing and using Adwita Square is entirely at your own risk.** The software is provided **"AS IS"**, without warranty of any kind, express or implied. **dev.g-mobile** assumes **no responsibility or liability** for any system instability, visual glitches, configuration changes, data loss, or any other direct or indirect damages resulting from the installation or use of this extension.
 
 ---
 
